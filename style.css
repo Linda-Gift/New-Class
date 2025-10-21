@@ -1,0 +1,75 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+/* Reset Page */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: "Bricolage Grotesque", sans-serif;
+    line-height: -1.75rem;
+}
+
+/* parent-container Styling */
+.parent{
+    width: 100%;
+    height: auto;
+    background-color: #e3e3e3;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    Padding: 9rem 0 7rem 0;
+}
+
+/* child-container Styling */
+.child{
+    width: 40%;
+    height: auto;
+    border: 1px solid #181818;
+    Padding: 4rem 3rem;
+    background-color: azure;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    row-gap: 0.8rem;
+}
+
+.first-child{
+    width: 100%;
+    height: auto;
+    background-color: #e8e8e8;
+    border:#181818 1px solid;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem;
+}
+
+/* .profit-text, .loss{
+    width: fit-content;
+    height: auto;
+    border:#181818 1px solid;
+    padding: 0.6rem;
+}
+
+.profit-text p, .loss p{
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: maroon;
+}
+
+.figure-container{
+    width: fit-content;
+    height: auto;
+    border: #181818 1px solid;
+    display: flex;
+    flex-direction: row;
+    justify-content: start;
+    align-items: start;
+    padding: 1rem;
+}
+.figure-container h1{
+    font-size: clamp(1rem, 1vw + 0.8rem, 2rem);
+} */
