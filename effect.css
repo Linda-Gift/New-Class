@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,200..800&display=swap');
+
+/* Reset Page */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing:border-box;
+    font-family: "Bricolage Grotesque", sans-serif;
+    line-height: -1.75rem;
+}
+
+.overall-container{
+    width: 100%;
+    height: auto;
+    display: flex;
+    flex-direction: column;
+    background-color: lightgray;
+}
+
+.first-container{
+    width: 100%;
+    height: 100vh;
+    background-color: skyblue;
+}
+
+.second-container{
+    width: 100%;
+    height: 200vh;
+    background-color: olive;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+      
+}
+
+.third-container{
+    width: 100%;
+    height: 100vh;
+    background-color: coral;
+}
+
+.fourth-container{
+    width: 100%;
+    height: 100vh;
+    background-color: teal;
+}
+
+button{
+    width: fit-content;
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: #ffffff;
+    background-color: black;
+    padding: 1.5rem;
+    border-radius: 0.6rem;    
+}
+
+.sticky-container{
+    width: 500px;
+    height: 200px;
+    background-color: black;
+    position: sticky;
+    top: 0.5rem; 
+}
